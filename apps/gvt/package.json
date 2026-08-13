@@ -1,0 +1,21 @@
+{
+  "name": "@repo/gvt",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsdown"
+  },
+  "dependencies": {
+    "@ai-sdk/groq": "4.0.27",
+    "@ai-sdk/tui": "1.0.60",
+    "ai": "7.0.59",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@repo/tsdown-config": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "@types/node": "catalog:",
+    "tsdown": "catalog:",
+    "typescript": "catalog:"
+  }
+}

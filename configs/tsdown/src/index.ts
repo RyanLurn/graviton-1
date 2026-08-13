@@ -18,3 +18,15 @@ export function createLibConfig({
     exports,
   } satisfies UserConfig;
 }
+
+export function createCliConfig({
+  entry = "src/index.ts",
+}: {
+  entry?: UserConfig["entry"];
+} = {}) {
+  return {
+    entry,
+    platform: "node",
+    exports: true,
+  } satisfies UserConfig;
+}
