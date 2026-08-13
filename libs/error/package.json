@@ -2,6 +2,12 @@
   "name": "@repo/error",
   "private": true,
   "type": "module",
+  "exports": {
+    "./classes/base": "./dist/classes/base.js",
+    "./classes/unexpected": "./dist/classes/unexpected.js",
+    "./types": "./dist/types.js",
+    "./package.json": "./package.json"
+  },
   "scripts": {
     "build": "tsdown"
   },
