@@ -250,6 +250,21 @@ importers:
 
   configs/typescript: {}
 
+  libs/error:
+    devDependencies:
+      '@repo/tsdown-config':
+        specifier: workspace:*
+        version: link:../../configs/tsdown
+      '@repo/typescript-config':
+        specifier: workspace:*
+        version: link:../../configs/typescript
+      tsdown:
+        specifier: 'catalog:'
+        version: 0.22.14(typescript@7.0.2)
+      typescript:
+        specifier: 'catalog:'
+        version: 7.0.2
+
 packages:
 
   '@oxc-project/types@0.143.0':
