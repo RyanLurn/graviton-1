@@ -27,6 +27,6 @@ export function createCliConfig({
   return {
     entry,
     platform: "node",
-    exports: true,
+    exports: false,
   } satisfies UserConfig;
 }

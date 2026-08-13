@@ -5,10 +5,6 @@
     "gvt": "./dist/index.mjs"
   },
   "type": "module",
-  "exports": {
-    ".": "./dist/index.mjs",
-    "./package.json": "./package.json"
-  },
   "scripts": {
     "build": "tsdown"
   },
