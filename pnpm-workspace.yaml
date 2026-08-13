@@ -19,3 +19,5 @@ allowBuilds:
 
 minimumReleaseAge: 1440
 minimumReleaseAgeStrict: true
+
+enableGlobalVirtualStore: true
